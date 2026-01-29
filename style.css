@@ -1,0 +1,44 @@
+body{
+    background-color: #ffdde1;
+    font-family: 'hirosh';
+}
+
+h1{
+    text-align: center;
+    color: #ff6f91;
+    font-size: 50px;
+    margin-top: 30px;
+}
+
+p{
+    font-size: 20px;
+    color: #4a4a4a;
+    line-height: 1.6;
+    margin: 20px;
+    text-align: justify;
+    border-color: #ff6f91;
+}
+
+.red{
+    color: red;
+    text-align: center;
+}
+
+.green{
+    color: green;
+    text-align: center;
+}
+
+#huruf-besar{
+    text-align: center;
+    text-transform: uppercase;
+    text-transform: bold; 
+    font-style: italic;
+}
+
+footer{
+    text-align: center;
+    margin-top: 40px;
+    color: #ff6f91;
+}
+
