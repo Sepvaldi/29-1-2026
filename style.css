@@ -29,6 +29,18 @@ p{
     text-align: center;
 }
 
+.blue{
+    color: blue;
+    text-align: center;
+}
+
+.yellow{
+    color: yellow;
+    text-align: center;
+    text-decoration: underline;
+}
+
+
 #huruf-besar{
     text-align: center;
     text-transform: uppercase;
@@ -41,4 +53,5 @@ footer{
     margin-top: 40px;
     color: #ff6f91;
 }
+
 
